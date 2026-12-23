@@ -1,4 +1,7 @@
+# Version control
 **/.git
+
+# Virtual environments
 **/.env
 **/.env.*
 **/*.pem
@@ -6,7 +9,11 @@
 **/*.p12
 **/*.pfx
 **/.venv
+
+# Python cache
 **/__pycache__
+
+# Development files
 **/node_modules
 **/.pytest_cache
 **/.ruff_cache
