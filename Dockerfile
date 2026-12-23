@@ -53,3 +53,6 @@ RUN addgroup --system non-root \
   && adduser --system --ingroup non-root non-root
 
 USER non-root
+
+EXPOSE 8000
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
